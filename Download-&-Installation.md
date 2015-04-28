@@ -1,6 +1,6 @@
 To download the SDK use this link or use the **Download ZIP** button from the repository.
 
-[![](http://public.gameanalytics.com/resources/images/sdk_doc/general/btn_download.png)](https://github.com/GameAnalytics/GA-SDK-IOS-DEV/archive/master.zip)
+[![](http://public.gameanalytics.com/resources/images/sdk_doc/general/btn_download.png)](https://github.com/GameAnalytics/GA-SDK-IOS/archive/master.zip)
 
 Unzip the files and add to your Xcode project.
 - **GameAnalytics.h**  
