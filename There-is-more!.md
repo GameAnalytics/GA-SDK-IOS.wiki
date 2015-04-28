@@ -1,0 +1,9 @@
+There is much more to [GameAnalytics](www.gameanalytics.com) and we suggest that you read our [general documentation](http://support.gameanalytics.com).
+
+Please create a [support ticket](http://support.gameanalytics.com/hc/en-us/requests/new) if you have any feedback like..
+* bugs
+* confusing features or UI
+* great ideas!
+
+<br>
+We hope you enjoy our service!

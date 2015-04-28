@@ -1,0 +1,45 @@
+The SDK is designed to be as silent as possible and use very few resources. You will therefore not get much information by default in the Xcode console.  
+
+We have 2 different debug log types that can be enabled / disabled (at any time).
+* info log
+* verbose log
+
+Info log
+-----------
+This will print short messages when some action is being performed by the SDK. Sometimes cropping text.
+
+Enable info log when implementing the SDK - remember to **turn it off** in production!
+``` objective-c
+ [GameAnalytics setEnabledInfoLog:YES];
+```
+
+``` ShellSession
+ Info/GameAnalytics: Add DESIGN event: {eventId:someEvent, value:0}
+ Info/GameAnalytics: Add DESIGN event: {eventId:someOtherEvent, value:100}
+ Info/GameAnalytics: Add ERROR event: {severity:info, message:This is some in}
+```
+
+Verbose Log
+-------------
+The verbose log will enable console output of each event (all fields) in JSON string format. This is the data being submitted to the GA servers.
+
+Enable verbose log when troubleshooting events.
+``` objective-c
+ [GameAnalytics setEnabledVerboseLog:YES];
+```
+
+This can result in a lot of text. When troubleshooting/debugging events it is therefore recommended to enable/disable when performing the action that need inspection.
+
+Troubleshooting example.
+``` objective-c
+ // enable verbose log
+ [GameAnalytics setEnabledVerboseLog:YES];
+ // add event you need to troubnleshoot / inspect
+ [GameAnalytics addDesignEventWithEventId:@"Some:Event" value:@100];
+ // disable verbose log 
+ [GameAnalytics setEnabledVerboseLog:NO];
+
+```
+
+<br><br>
+[**NEXT &nbsp;→**](Verify Implementation)
