@@ -40,7 +40,7 @@ In iOS objective-c you can get the receipt string like this.
 
 Business event with auto fetch receipt
 -------------------------
-Using an alternative method the SDK will attempt to **retrieve the receipt automatically** when called directly after a successful in-app purchase. The code doing that is identical (almost) to the objective-c example above.
+Using an alternative method the SDK will attempt to **retrieve the receipt automatically** when called directly after a successful in-app purchase. The code performed by the SDK is identical (almost) to the objective-c example above.
 ``` objective-c
  [GameAnalytics addBusinessEventWithCurrency:@"USD" amount:999 itemType:@"Weapon" itemId:@"SwordOfFire" cartType:@"Menu" autoFetchReceipt: YES];
 ```
