@@ -7,7 +7,7 @@ Now we should be ready for adding code to activate the SDK!
 The **configuration** and **initialization** steps should be called inside the common iOS method **applicationDidFinishLaunchingWithOptions** located in the **AppDelegate** class.
 
 <br>
-Once step 1+2 are called you can add events at different parts of the game code where some relevant action is happening.
+Once step 1 & 2 is done you can add events at different parts of the game code where some relevant action is happening.
 
 <br>
 Remember to import the GameAnalytics.h file whenever you need to call the SDK.
