@@ -20,7 +20,7 @@ For certain types it is required to define a whitelist containing possible uniqu
 
 <br>
 > :information_source: <br>
-> Processing many unique dimension values can be taxing on our servers. A few games can seriously increase our cost and stability due to an ill conceived implementation. We will block games if too many unique dimension values are submitted. Therefore we have this requirement in the SDK to guide users into planning their dimension values.
+> Processing many unique dimension values can be taxing on our servers. A few games with a poor implementation can seriously increase our cost and stability. We will block games that submit too many unique dimension values. Therefore we have this requirement in the SDK to guide users into planning their dimension values.
 
 <br>
 ``` objective-c
