@@ -1,4 +1,4 @@
-To initialize you need to call this method using the **game key** and **game secret** for your game. 
+Call this method to initialize using the **game key** and **game secret** for your game. 
 
 ``` objective-c
 // Initialize
