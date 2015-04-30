@@ -5,6 +5,11 @@ Call this method to initialize using the **game key** and **game secret** for yo
 [GameAnalytics initializeWithGameKey:@"[game key]" gameSecret:@"[secret key]"];
 ``` 
 
+>:bulb:  
+> Don't have any keys yet?<br>
+> Head over [here](http://go.gameanalytics.com/signup) and register your game at the GameAnalytics website!
+
+<br>
 Below is common example of the code place there.
 
 ``` objective-c  
