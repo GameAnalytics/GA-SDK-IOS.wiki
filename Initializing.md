@@ -10,7 +10,7 @@ Call this method to initialize using the **game key** and **game secret** for yo
 > Head over [here](http://go.gameanalytics.com/signup) and register your game at the GameAnalytics website!
 
 <br>
-Below is common example of the code place there.
+Below is common example of the code placed in the **AppDelegate**.
 
 ``` objective-c  
  #import "GameAnalytics.h"
