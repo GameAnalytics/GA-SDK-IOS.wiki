@@ -1,8 +1,8 @@
-The **configuration phase** happens **before initialization** is called. The available options are listed here.
+The **configuration phase** happens **before initialization** is called. The available configuration options are listed here.
 - build
-- list of available (allowed) custom dimensions
-- list of available (allowed) resource currencies
-- list of available (allowed) resource item types
+- available (allowed) custom dimensions
+- available (allowed) resource currencies
+- available (allowed) resource item types
 
 <br>
 **Build**
