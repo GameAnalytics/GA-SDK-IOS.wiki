@@ -28,7 +28,7 @@ receipt          | base64 string  | The transaction receipt. Nil allowed. | nil
 If the receipt is **nil** (or is an invalid receipt) then the GA servers will register that amount as **not validated**. 
 
 <br>
-In iOS objective-c you can get the receipt string like this.
+In iOS objective-c you can get the receipt string like this (iOS7+).
 ```objective-c
  NSURL *receiptUrl = [[NSBundle mainBundle] appStoreReceiptURL];
  if (![[NSFileManager defaultManager] fileExistsAtPath:[receiptUrl path]]) {
@@ -37,10 +37,19 @@ In iOS objective-c you can get the receipt string like this.
  }
 ```
 
+For iOS6 you need the transaction object to get the receipt.
+```objective-c
+    NSData *receiptData = [transaction transactionReceipt];
+    NSString *receipt = [receiptData base64Encoding];
+```
 
-Business event with auto fetch receipt
+Business event with auto fetch receipt (iOS7+)
 -------------------------
-Using an alternative method the SDK will attempt to **retrieve the receipt automatically** when called directly after a successful in-app purchase. The code performed by the SDK is identical (almost) to the objective-c example above.
+Using an alternative method it is possible to let the SDK **retrieve the receipt automatically** when called directly after a successful in-app purchase. The code performed by the SDK is identical (almost) to the objective-c example above for iOS7+.
+
+> :warning:  
+> Using this method on **iOS6.x** devices will cause the business event to be ignored. When supporting iOS6 you should retrieve and specify receipt manually.
+
 ``` objective-c
  [GameAnalytics addBusinessEventWithCurrency:@"USD" amount:999 itemType:@"Weapon" itemId:@"SwordOfFire" cartType:@"Menu" autoFetchReceipt: YES];
 ```
