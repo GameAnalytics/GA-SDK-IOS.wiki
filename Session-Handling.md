@@ -14,5 +14,10 @@ On iOS a new session will start once the game is launched (or when the app is "g
  3. Run a background task to submit queued events.
 
 
+<br>
+> :warning: <br>
+> If you are deploying **testflight** builds then please note that every launch of the game will **generate a new user**. This is due to how testflight is simulating certain device identifiers. **Testflight** session will then register the same user as a "New User" each time the game is launched.<br>
+> Once it is deployed to the app store (or run locally on an actual device) it will work as intended.
+
 <br><br>
 [**NEXT &nbsp;→**](Event Queue)
