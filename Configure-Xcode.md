@@ -5,7 +5,7 @@ To use the SDK in Xcode it is needed to add both the SDK library and it's depend
 - libz.dylib
 - libGameAnalytics.a
 
-![](http://public.gameanalytics.com/resources/images/sdk_doc/native_ios/xcode_libs.png)
+![](http://public.gameanalytics.com/resources/images/sdk_doc/native_ios/xcode_libs.png?nocache=1)
 
 Using Swift?
 ------------
