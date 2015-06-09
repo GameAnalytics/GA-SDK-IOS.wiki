@@ -29,7 +29,7 @@ Set Facebook ID.
 Field        | Type     | Description | Example 
 :------------| :------- | :------------- | :---------
 gender       | string   | Gender of player. | female,  male
-birthYear    | string   | The year the player was born. | 1980
+birthYear    | integer   | The year the player was born. | 1980
 facebookId   | string   | Facebook Id of the player. | 123456789012345
 
 <!--
