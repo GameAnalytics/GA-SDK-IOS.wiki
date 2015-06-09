@@ -1,6 +1,8 @@
 Business events are used to track in-game transactions using real money.
-
-Jailbroken devices can pollute this metric and we therefore provide **receipt validation**. Submit the receipt with the event and the GA servers will then validate the transaction. 
+<br>
+> :information_source:  
+> If your app is hacked it can result in polluted revenue data. Hacking often involve faking/simulating all purchase requests and these amounts will then also be sent to GameAnalytics.  
+> Therefore we provide **receipt validation** verifying each purchase on GA servers to make sure the metrics reflect the actual spending in your game.
 
 <!--
 >:information_source: <br>
