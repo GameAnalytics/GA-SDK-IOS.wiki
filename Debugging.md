@@ -6,7 +6,7 @@ We have 2 different debug log types that can be enabled / disabled (at any time)
 
 Info log
 -----------
-This will print short messages when some action is being performed by the SDK. Sometimes cropping text.
+Short messages will be output when enabled explaining when some action is being performed by the SDK. Sometimes cropping text / values to make it more readable.
 
 Enable info log when implementing the SDK - remember to **turn it off** in production!
 ``` objective-c
@@ -21,7 +21,7 @@ Enable info log when implementing the SDK - remember to **turn it off** in produ
 
 Verbose Log
 -------------
-The verbose log will enable console output of each event (all fields) in JSON string format. This is the data being submitted to the GA servers.
+Console output when each event is added (all fields) in JSON string format. This is the data being submitted to the GA servers for each event.
 
 Enable verbose log when troubleshooting events.
 ``` objective-c
@@ -34,7 +34,7 @@ Troubleshooting example.
 ``` objective-c
  // enable verbose log
  [GameAnalytics setEnabledVerboseLog:YES];
- // add event you need to troubnleshoot / inspect
+ // add event you need to troubleshoot / inspect
  [GameAnalytics addDesignEventWithEventId:@"Some:Event" value:@100];
  // disable verbose log 
  [GameAnalytics setEnabledVerboseLog:NO];
