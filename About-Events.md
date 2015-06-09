@@ -26,7 +26,7 @@ GameAnalytics feature the following event types.
 
 <br>
 > :information_source:  
-> Please read our guide on [how to structure your events](http://www.gameanalytics.com/docs/ga-data/).<br>
+> Please read our event guide [here](http://www.gameanalytics.com/docs/ga-data/).<br>
 > You will get the most benefit of GameAnalytics when understanding **what** and **how** to track.
 
 <br><br>
