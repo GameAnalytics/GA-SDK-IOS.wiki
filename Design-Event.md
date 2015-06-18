@@ -36,6 +36,7 @@ value         | float      | A float event tied to the eventId. Will result in s
 > This is far too many. Also the damage should be put as a value and not in the event string. The processing will perhaps be blocked for a game doing this and cause other problems when browsing our tool.  
 >  
 > The maximum amount of unique nodes generated should be around 10k. 
+
 <br>
 > :information_source:  
 > For more information on the design event go [here](http://www.gameanalytics.com/docs/ga-data/).
