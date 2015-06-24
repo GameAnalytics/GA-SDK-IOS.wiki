@@ -6,12 +6,10 @@ Business events are used to track in-game transactions using real money.
 >  
 > GameAnalytics provide the option of **receipt validation** for each purchase sent to GA servers. This process can ensure that revenue metrics reflect the actual spending in your game.  
 
-<!--
 <br>
 >:warning: <br>
 > Some configuration is needed before receipt validation will be active.  
-> Read more information about receipt validation for different platforms [here](www.gameanalytics.com). 
--->
+> Read information about validation abd requirements for different platforms [here](http://www.gameanalytics.com/docs/purchase-validation). 
   
 Business event with receipt
 -------------------------
