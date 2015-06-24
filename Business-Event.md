@@ -14,7 +14,7 @@ Business events are used to track in-game transactions using real money.
 <br>
 Business event with receipt
 -------------------------
-When an in-app purchase is completed you should call the following method to add a business event.
+When an in-app purchase is completed call the following method.
 ``` objective-c
  [GameAnalytics addBusinessEventWithCurrency:@"USD" amount:999 itemType:@"Weapon" itemId:@"SwordOfFire" cartType:@"Menu" receipt:**receipt string**];
 ```
