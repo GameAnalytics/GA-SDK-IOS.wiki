@@ -18,7 +18,7 @@ GameAnalytics feature the following event types.
 > level_name could be 100 values, weapon_used could be 300 values and damage_done could be 1-5000 perhaps.
 > This will generate an event hierarchy with:  
 >  
-> 100 * 300 * 5000 = 1.5M possible nodes.  
+> 100 * 300 * 5000 = 150M possible nodes.  
 >
 > This is far too many. Also the damage should be put as a value and not in the event string. The processing will perhaps be blocked for a game doing this and cause other problems when browsing our tool.  
 >  
