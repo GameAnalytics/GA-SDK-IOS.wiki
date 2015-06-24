@@ -11,6 +11,7 @@ Business events are used to track in-game transactions using real money.
 > Some configuration is needed before receipt validation will be active.  
 > Read information about validation abd requirements for different platforms [here](http://www.gameanalytics.com/docs/purchase-validation). 
   
+<br>
 Business event with receipt
 -------------------------
 When an in-app purchase is completed you should call the following method to add a business event.
