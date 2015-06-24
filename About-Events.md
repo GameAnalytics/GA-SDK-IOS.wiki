@@ -10,6 +10,7 @@ GameAnalytics feature the following event types.
 
 <br>
 > :warning:  
+> Event id's are strings separated by colons defining an event hierarchy - like "kill:robot:large".  
 > It is important to not generate an excessive amount of unique nodes possible in the event hierarchy tree.  
 >
 > A bad implementation example.  
@@ -23,6 +24,7 @@ GameAnalytics feature the following event types.
 > This is far too many. Also the damage should be put as a value and not in the event string. The processing will perhaps be blocked for a game doing this and cause other problems when browsing our tool.  
 >  
 > The maximum amount of unique nodes generated should be around 10k.  
+
 
 <br>
 > :information_source:  
