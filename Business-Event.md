@@ -64,7 +64,7 @@ Using an alternative method it is possible to let the SDK **retrieve the receipt
 <br>
 Price (cents) and the currency ISO 4217 format
 -------------------------
-The amount is an integer with the price cent value. Basically this mean multiplying the retrieved price with 100. Also the currency has to conform to the ISO 4217 format.  
+The amount is an integer with the price cent value. Basically this means multiplying the retrieved price with 100. Also the currency has to conform to the ISO 4217 format.  
 
 In Objective-C you implement IAP using the [SKProduct](https://developer.apple.com/library/mac/documentation/StoreKit/Reference/SKProduct_Reference/) classes. When initializing you would call the **initWithProductIdentifiers** method using the **SKProductsRequest** and get a list of products (valid and invalid). Also when completing the actual purchase you should have the **SKProduct** object.
 
