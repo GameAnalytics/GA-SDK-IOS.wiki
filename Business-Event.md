@@ -78,7 +78,8 @@ The code below demonstrates how to get price (cents) and currency from an SKProd
     NSNumberFormatter *numberFormatter = [[NSNumberFormatter alloc] init];
     [numberFormatter setLocale:skProduct.priceLocale];
     NSString *currency = [numberFormatter currencyCode];
-    NSDecimalNumber *priceInCents = [skProduct.price decimalNumberByMultiplyingBy:[NSDecimalNumber decimalNumberWithString:@"100"]];
+    NSInteger priceInCents = [[skProduct.price decimalNumberByMultiplyingBy:[NSDecimalNumber decimalNumberWithString:@"100"]] intValue];
+
 ```
 
 <br>
