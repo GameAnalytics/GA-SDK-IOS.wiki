@@ -18,7 +18,7 @@ Find our registered pod [here](https://cocoapods.org/?q=GA-SDK-IOS).
 If you have not used pods before, then it is recommended to go to [cocoapods.org](https://cocoapods.org/) and read more about it. 
 
 <br>
-Update your podfile (in your project directory) with this information using your project name and the current SDK version released.
+Update your **Podfile** (in your project directory) with this information using your project name and the current SDK version released.
 
 ```json
 target 'GA-GAME-PROJECT]' do
