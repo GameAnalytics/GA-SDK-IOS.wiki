@@ -14,7 +14,7 @@ Select to 'copy the files' into your project.
 
 CocoaPods
 ------------
-It is possible to install through CocoaPods. Find our pod [here](https://cocoapods.org/?q=GA-SDK-IOS).  
+Find our registered pod [here](https://cocoapods.org/?q=GA-SDK-IOS).  
 If you have not used pods before, then it is recommended to go to [cocoapods.org](https://cocoapods.org/) and read more about it. 
 
 <br>
