@@ -1,11 +1,11 @@
 To use the SDK in Xcode it is needed to add both the SDK library and it's dependencies. In the "Build Phases" section add the following to "Link Binary With Libraries".
 - AdSupport.framework
 - SystemConfiguration.framework
-- libsqlite3.dylib
-- libz.dylib
+- libsqlite3.tbd
+- libz.tbd
 - libGameAnalytics.a
 
-![](http://public.gameanalytics.com/resources/images/sdk_doc/native_ios/xcode_libs.png?nocache=1)
+![](http://public.gameanalytics.com/resources/images/sdk_doc/native_ios/xcode_libs.png?nocache=2)
 
 Using Swift?
 ------------
