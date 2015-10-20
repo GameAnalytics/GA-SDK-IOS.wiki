@@ -1,4 +1,5 @@
-To use the SDK in Xcode it is needed to add both the SDK library and it's dependencies. In the "Build Phases" section add the following to "Link Binary With Libraries".
+To use the SDK in Xcode it is needed to add both the SDK library and it's dependencies. In the "Build Phases" section add the following to "Link Binary With Libraries" for **Xcode7** (using .tbd libraries).  
+
 - AdSupport.framework
 - SystemConfiguration.framework
 - libsqlite3.tbd
