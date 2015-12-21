@@ -21,7 +21,7 @@ If you have not used pods before, then it is recommended to go to [cocoapods.org
 Update your **Podfile** (in your project directory) with this information using your project name and the current SDK version released.
 
 ```json
-target '[YOUR GAME PROJECT NAME]' do
+target '[YOUR-GAME-PROJECT-NAME]' do
   pod 'GA-SDK-IOS', '~> 2.0'
 end
 ```
