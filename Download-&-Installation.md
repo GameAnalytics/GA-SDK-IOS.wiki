@@ -7,6 +7,9 @@ To manually download the SDK files use this button (or use the **Download ZIP** 
 These files contain both a **static library** and a **framework**.  
 Use one of these depending on the  project.
 
+>:warning:  
+> All libraries are compiled with **bitcode support** and require Xcode7+. If using Xcode6 then use the static library placed in the **Library non-bitcode** folder.
+
 #### Static files
 
 These 2 files are placed inside the Library folder. Add to your Xcode project.  
