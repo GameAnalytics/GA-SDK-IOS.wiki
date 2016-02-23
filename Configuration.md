@@ -1,5 +1,6 @@
 The **configuration phase** happens **before initialization** is called. The available configuration options are listed here.
 - build
+- user id
 - available (allowed) custom dimensions
 - available (allowed) resource currencies
 - available (allowed) resource item types
@@ -13,6 +14,18 @@ Build is used to specify the current version of your game. Specify it using a st
  [GameAnalytics configureBuild:@"alpha 0.1.0"];
 ```
 
+<br>
+**User id**
+
+The SDK will automatically generate a user id and this is perfectly fine for almost all cases. Sometimes it is useful to supply this user_id manually - for example if you download raw data for processing and need to match your internal user id (could be a database index on your user table) to the data collected through GameAnalytics. 
+
+
+Note that if you introduce this into a game that is already deployed (using the automatic id) it will start counting existing users as **new users** and your metrics will be affected. Use this from the start of the app lifetime. 
+
+``` objective-c
+ // Set custom user id
+ [GameAnalytics configureUserId:@"user1234567879"];
+```
 <br>
 **Specifying allowed values**
 
