@@ -16,7 +16,9 @@ On iOS a new session will start once the game is launched (or when the app is "g
 
 <br>
 > :warning: <br>
-> If you are deploying **testflight** builds then please note that every launch of the game will **generate a new user**. This is due to how testflight is simulating certain device identifiers. A **testflight** game will register the same user as a "New User" each time the game is launched.<br>
+> If you are deploying **testflight** builds then please note that user id's are handled a bit differently.
+> The **testflight** environment is lacking any useful identifiers (they are random each app launch).
+> The SDK will create a random user_id internally and use it for each app launch. If the game is removed and installed again, then a new user_id will be created though and it will register as a new user.
 > Once it is deployed to the app store (or run locally on an actual device) it will track users (returning etc.) correctly.
 
 <br><br>
