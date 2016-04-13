@@ -31,7 +31,7 @@ Resource events are used to register the flow of your in-game economy (virtual c
 Field         | Type    | Description | Example
 :------------ | :------- | :------------- | :-----------
 flowType      | enum    | A defined enum for sourcing and sinking resources. | GAResourceFlowTypeSink
-currency      | string  | The resource type/currency to track. Has to be one of the [configured available resource currencies](Configuration). | Gems, BeamBoosters, Coins
+currency      | string  | The resource type/currency to track. Has to be one of the [configured available resource currencies](Configuration).<br>This string can only contain [A-Za-z] characters. | Gems, BeamBoosters, Coins
 amount        | float   | Amount sourced or sinked. 0 or negative numbers are not allowed. | 100.0
 itemType      | string  | For **sink** events it can describe an item category you are buying (Weapons) or a place (Gameplay) the currency was consumed. For **source** events it can describe how the currency was gained. For example "IAP" (for in-app purchase) or from using another currency (Gems). Has to be one of the [configured available itemTypes](Configuration). | Weapons, IAP, Gameplay, Boosters 
 itemId        | string  | For **sink** events it can describe the specific item (SwordOfFire) gained. If consumed during Gameplay you can simply use "Consumed". For **source** events it describes how the player got the added currency. This could be buying a pack (BoosterPack5) or earned through Gameplay when completing a level (LevelEnd). | BoosterPack5, SwordOfFire, LevelEnd, Coins400
