@@ -10,6 +10,11 @@ Call this method to initialize using the **game key** and **game secret** for yo
 > Head over [here](http://go.gameanalytics.com/signup) and register your game at the GameAnalytics website!
 
 <br>
+## Session
+Once initialize is called it will **start the first session** and automatically handle session changes based on activity events. Read more about sessions [here](Session Handling) including **manual session handling**.
+
+<br>
+##Example
 Below is common example of the code placed in the **AppDelegate** class.
 
 ``` objective-c  
