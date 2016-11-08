@@ -2,7 +2,7 @@ Whenever an event is added (and validated) it will be added to a local database 
  
 Interval
 --------
-Every **15 seconds** the SDK will start a task for submitting queued events since last submit. This processing is done in a separate **low-priority thread** that will have minimum impact on performance. The payload is gzipped and will therefore only consume a small amount of bandwidth.
+Every **8 seconds** the SDK will start a task for submitting queued events since last submit. This processing is done in a separate **low-priority thread** that will have minimum impact on performance. The payload is gzipped and will therefore only consume a small amount of bandwidth.
 
 Offline
 -------
