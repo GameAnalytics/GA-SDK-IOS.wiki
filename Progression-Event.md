@@ -8,6 +8,11 @@ Add a progression **start** event.
  [GameAnalytics addProgressionEventWithProgressionStatus:GAProgressionStatusStart progression01:@"world01" progression02:@"stage01" progression03:@"level01"];
 ```
 
+Add a progression **start** event using only Progression1.
+``` objective-c
+ [GameAnalytics addProgressionEventWithProgressionStatus:GAProgressionStatusStart progression01:@"world01" progression02:nil progression03:nil];
+```
+
 Add a progression **complete** event with or without score.  
 ``` objective-c
  [GameAnalytics addProgressionEventWithProgressionStatus:GAProgressionStatusComplete progression01:@"world01" progression02:@"stage01" progression03:@"level01" score:15000];
