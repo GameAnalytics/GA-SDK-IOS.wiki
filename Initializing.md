@@ -26,7 +26,7 @@ Below is common example of the code placed in the **AppDelegate** class.
 
     // Enable implementation log (disable in production)
     [GameAnalytics setEnabledInfoLog:YES];
-    [GameAnalytics setEnabledVerboseLog:NO];
+    [GameAnalytics setEnabledVerboseLog:YES];
 
     // Set build version
     [GameAnalytics configureBuild:@"0.1.0"];
@@ -46,6 +46,8 @@ Below is common example of the code placed in the **AppDelegate** class.
     return YES;
 }
 ```
+<br>
+It is important at this stage that you make sure the initialisation is done correctly. You can verify this by looking after logs tagged with GameAnalytics that confirm events are being sent. Read more about printing info and verbose logs [here](https://github.com/GameAnalytics/GA-SDK-IOS/wiki/Debugging).
 
 <br><br>
 [**NEXT &nbsp;→**](About Events)
