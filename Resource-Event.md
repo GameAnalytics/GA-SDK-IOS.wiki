@@ -45,6 +45,7 @@ itemId        | string  | For **sink** events it can describe the specific item 
 <br>
 > :information_source:  
 > For more information on the resource event go [here](http://www.gameanalytics.com/docs/ga-data/) .
+> <br>
 > Make sure you locally test the instrumented resource events and they are being sent without any difficulties by verifying the info and verbose logs at runtime.
 
 <br><br>
