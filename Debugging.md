@@ -1,6 +1,6 @@
 The SDK is designed to be as silent as possible and use very few resources. You will therefore not get much information by default in the Xcode console.  
 
-We have 2 different debug log types that can be enabled / disabled (at any time).
+We have 2 different debug log types that can be enabled / disabled independently.
 * info log
 * verbose log
 
