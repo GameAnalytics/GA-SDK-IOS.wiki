@@ -20,10 +20,9 @@ Field            | Type    | Description | Example
 :---------------- | :------- | :------------- | :-----------
 customDimension  | string  | One of the available dimension values set in the [configuration phase](Configuration). Will persist cross session. Set to nil to reset. | ninja
 
-<br>
-> :information_source: <br>
+ 
+> :information_source:  
 > Read more about custom dimensions [here](http://www.gameanalytics.com/docs/custom-dimensions).
 
-
-<br><br>
-[**NEXT &nbsp;→**](User Information)
+  
+[**NEXT &nbsp;→**](User-Information)
