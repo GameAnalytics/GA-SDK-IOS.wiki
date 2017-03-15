@@ -21,8 +21,8 @@ In the **Build Settings** for the Xcode Swift project locate the section called 
 
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/native_ios/swift_bridging.png)
 
-<br>
+
 Now you are ready to write some code!
 
-<br><br>
-[**NEXT &nbsp;→**](Using the SDK)
+  
+[**NEXT &nbsp;→**](Using-the-SDK)
