@@ -14,7 +14,7 @@ Call this method to initialize using the **game key** and **game secret** for yo
 Once initialize is called it will **start the first session** and automatically handle session changes based on activity events. Read more about sessions [here](Session Handling) including **manual session handling**.
 
 
-##Example
+## Example
 Below is common example of the code placed in the **AppDelegate** class.
 
 ``` objective-c  
