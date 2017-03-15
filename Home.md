@@ -7,7 +7,7 @@ For more information about the **GameAnalytics** service please read our [suppor
 If you have any feedback / questions / bugreports then please do not hesitate to [contact](http://support.gameanalytics.com/hc/en-us/requests/new) our friendly support ninjas. :couple: 
 
 <br>
->:bulb:  
+> :bulb:  
 > Do you have your game registered at the GameAnalytics website?  
 > Head over [here](http://go.gameanalytics.com/signup) and get your game keys!
 
