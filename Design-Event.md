@@ -1,9 +1,9 @@
 Every game is special. Therefore some needed events might not be covered by our [other event types](About Events). The design event is available for you to add your own eventid hierarchy. 
 
->:information_source:<br>
+>:information_source: 
 > Please note that custom dimensions and progression filters will not be added on design and error events. Therefore you cannot (at the moment) filter by these when viewing design or error metrics.
 
-<br>
+ 
 To add a design event call the following method.
 ``` objective-c
  [GameAnalytics addDesignEventWithEventId:@"Kill:Sword:Robot"];
@@ -14,14 +14,14 @@ It is also possible to add a float value to the event.
  [GameAnalytics addDesignEventWithEventId:@"BossFights:FireLord:KillTimeUsed" value:@234];
 ```
 
-<br>
+ 
 
 Field         | Type       | Description | Example
 :------------ |:---------- | :------------- | :------------
 eventId       | string     | The eventId is a hierarchy string that can consist of 1-5 segments separated by ':'. Each segment can have a max length of 32. | "StartGame:ClassLevel1_5", "StartGame:ClassLevel6_10"
 value         | float      | A float event tied to the eventId. Will result in sum & mean values being available. | 34.5
 
-<br>
+ 
 > :warning:  
 > It is important to not generate an excessive amount of unique nodes possible in the event hierarchy tree.  
 >
@@ -37,9 +37,9 @@ value         | float      | A float event tied to the eventId. Will result in s
 >  
 > The maximum amount of unique nodes generated should be around 10k. 
 
-<br>
+ 
 > :information_source:  
 > For more information on the design event go [here](http://www.gameanalytics.com/docs/ga-data/).
 
-<br><br>
-[**NEXT &nbsp;→**](Using Custom Dimensions)
+  
+[**NEXT &nbsp;→**](Using-Custom-Dimensions)
