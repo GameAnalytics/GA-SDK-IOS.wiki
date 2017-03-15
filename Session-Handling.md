@@ -5,7 +5,7 @@ By default the SDK will handle session start/end **automatically**, but it is al
 >  Be aware that the initialization will **always** automatically start the first session even with manual session handling.
 
  
-##Automatic session handling
+## Automatic session handling
 The automatic session handling will track the focused time the user is spending in your game - from game launch to the user leaving the game.
 
 **session start**  
@@ -15,7 +15,7 @@ On iOS a new session will start once the SDK is initialized or when the game is 
 A session will end once the game is **going to background**.
 
  
-##Manual session handling
+## Manual session handling
 You can enable/disable **manual session handling** if you wish to control when sessions end/start.  
 
 ``` obj-c 
@@ -28,7 +28,7 @@ You will then need to call **endSession** and **startSession** at the appropriat
 > With manual session handling it is recommended to also call **endSession** when the game event **going to background** is fired. This will ensure a correct session close when users click the home or on/off button.  
 
  
-###endSession()  
+### endSession()  
 
 ``` obj-c 
 [GameAnalytics endSession];
@@ -40,7 +40,7 @@ This will end a session if:
 - SDK is initialized (initialize will start a session automatically)
 
  
-###startSession()  
+### startSession()  
 
 ``` obj-c 
 [GameAnalytics startSession];
