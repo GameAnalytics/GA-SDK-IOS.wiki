@@ -6,14 +6,14 @@ Call this method to initialize using the **game key** and **game secret** for yo
 ``` 
 
 >:bulb:  
-> Don't have any keys yet?<br>
+> Don't have any keys yet?
 > Head over [here](http://go.gameanalytics.com/signup) and register your game at the GameAnalytics website!
 
-<br>
+  
 ## Session
 Once initialize is called it will **start the first session** and automatically handle session changes based on activity events. Read more about sessions [here](Session Handling) including **manual session handling**.
 
-<br>
+
 ##Example
 Below is common example of the code placed in the **AppDelegate** class.
 
@@ -46,8 +46,8 @@ Below is common example of the code placed in the **AppDelegate** class.
     return YES;
 }
 ```
-<br>
+
 It is important at this stage that you make sure the initialisation is done correctly. You can verify this by looking after logs tagged with GameAnalytics that confirm events are being sent. Read more about printing info and verbose logs [here](https://github.com/GameAnalytics/GA-SDK-IOS/wiki/Debugging).
 
-<br><br>
-[**NEXT &nbsp;→**](About Events)
+  
+[**NEXT &nbsp;→**](About-Events)
