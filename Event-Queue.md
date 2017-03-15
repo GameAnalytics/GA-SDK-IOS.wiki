@@ -8,5 +8,5 @@ Offline
 -------
 When a device is offline the events are still added to the queue. When the device is online it will submit.
 
-<br><br>
-[**NEXT &nbsp;→**](Thread Handling)
+ 
+[**NEXT &nbsp;→**](Thread-Handling)
