@@ -1,10 +1,10 @@
 By default the SDK will handle session start/end **automatically**, but it is also possible to **manually control** this yourself.
 
-<br>
+ 
 > :warning: 
-> <br>Be aware that the initialization will **always** automatically start the first session even with manual session handling.
+>  Be aware that the initialization will **always** automatically start the first session even with manual session handling.
 
-<br>
+ 
 ##Automatic session handling
 The automatic session handling will track the focused time the user is spending in your game - from game launch to the user leaving the game.
 
@@ -14,7 +14,7 @@ On iOS a new session will start once the SDK is initialized or when the game is 
 **session end**  
 A session will end once the game is **going to background**.
 
-<br>
+ 
 ##Manual session handling
 You can enable/disable **manual session handling** if you wish to control when sessions end/start.  
 
@@ -25,9 +25,9 @@ You can enable/disable **manual session handling** if you wish to control when s
 You will then need to call **endSession** and **startSession** at the appropriate times.  
 
 > :warning: 
-> <br>With manual session handling it is recommended to also call **endSession** when the game event **going to background** is fired. This will ensure a correct session close when users click the home or on/off button.  
+> With manual session handling it is recommended to also call **endSession** when the game event **going to background** is fired. This will ensure a correct session close when users click the home or on/off button.  
 
-<br>
+ 
 ###endSession()  
 
 ``` obj-c 
@@ -39,7 +39,7 @@ This will end a session if:
 - a session **is active**
 - SDK is initialized (initialize will start a session automatically)
 
-<br>
+ 
 ###startSession()  
 
 ``` obj-c 
@@ -52,7 +52,7 @@ This will start a new session if:
 
 If a current session is active then it will **end the current session and start a new one**.  
 
-<br>
+ 
 ## Behind the scenes
 This is what happens when the session is starting or ending.  
 
@@ -67,12 +67,12 @@ This is what happens when the session is starting or ending.
  2. Add a session_end event.
  3. Submit queued events.
 
-<br>
-> :warning: <br>
+ 
+> :warning:  
 > If you are deploying **testflight** builds then please note that user id's are handled a bit differently.
 > The **testflight** environment is lacking any useful identifiers (they are random each app launch).
 > The SDK will create a random user_id internally and use it for each app launch. If the game is removed and installed again, then a new user_id will be created though and it will register as a new user.
 > Once it is deployed to the app store (or run locally on an actual device) it will track users (returning etc.) correctly.
 
-<br><br>
-[**NEXT &nbsp;→**](Event Queue)
+  
+[**NEXT &nbsp;→**](Event-Queue)
