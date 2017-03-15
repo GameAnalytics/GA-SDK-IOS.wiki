@@ -19,5 +19,5 @@ Consider this example with 3 calls.
 The configureBuild is required to be called **before initialize** is completely finished. The design event call is required **after initialize** is finished. The queuing will make sure that each task is completely finished before proceeding to the next one.
 
 
-<br><br>
-[**NEXT &nbsp;→**](There is more!)
+  
+[**NEXT &nbsp;→**](There-is-more!)
