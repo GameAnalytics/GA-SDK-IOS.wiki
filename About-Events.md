@@ -10,7 +10,7 @@ GameAnalytics feature the following event types.
 
 
 > :warning:  
-> Event id's are strings separated by colons defining an event hierarchy - like "kill:robot:large".  
+> Event id's are strings separated by colons defining an event hierarchy - like `"kill:robot:large"`.  
 > It is important to not generate an excessive amount of unique nodes possible in the event hierarchy tree.  
 >
 > A bad implementation example.  
