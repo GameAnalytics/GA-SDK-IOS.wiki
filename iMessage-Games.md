@@ -25,7 +25,8 @@ Now open the `MessagesViewController.m` script and initialize the SDK.
 Remember to import the `GameAnalytics.h` header.
 
 > :bulb:  
-> The SDK tracks activity within your extension. If your extension contains multiple games than we suggest to track the custom activity for each game using [design events](Design).
+> The SDK tracks activity within your extension. If your extension contains multiple games then we suggest to track the custom activity for each game using [design events](Design).
+>
 > If your extension has multiple games we suggest recording the session time locally and sending it as a value attached to a design event.
 
 &nbsp;
