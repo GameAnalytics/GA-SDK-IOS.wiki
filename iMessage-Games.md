@@ -15,8 +15,6 @@ Now open the `MessagesViewController.m` script and initialize the SDK.
     [super viewDidLoad];
     if(!GA_started){
         // Do any additional GameAnalytics setup here (custom dimensions, enable/disable logging etc).
-        
-        //'iOS iMessage Test' game_id = 31879
         [GameAnalytics initializeWithGameKey:@"bd624ee6f8e6efb32a054f8d7ba11618" gameSecret:@"7f5c3f682cbd217841efba92e92ffb1b3b6612bc"];
     }
     GA_started = YES;
