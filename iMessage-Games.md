@@ -3,13 +3,9 @@ You can adapt the SDK to track iMessage extension apps. Due to the nature of ext
 First declare this bool in `MessagesViewController.h` as in the following example:
 
 ```objective-c
-#import <Messages/Messages.h>
-
 @interface MessagesViewController : MSMessagesAppViewController{
     bool GA_started;
 }
-
-@end
 ```
 
 Now go to `MessagesViewController.m` script and initialize the SDK.
