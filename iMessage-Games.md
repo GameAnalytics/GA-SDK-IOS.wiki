@@ -16,7 +16,7 @@ Now open the `MessagesViewController.m` script and initialize the SDK.
     if(!GA_started){
         // Do any additional GameAnalytics setup here (custom dimensions, enable/disable logging etc).
         //..
-        [GameAnalytics initializeWithGameKey:@"bd624ee6f8e6efb32a054f8d7ba11618" gameSecret:@"7f5c3f682cbd217841efba92e92ffb1b3b6612bc"];
+        [GameAnalytics initializeWithGameKey:@"[game key]" gameSecret:@"[secret key]"];
     }
     GA_started = YES;
 }
