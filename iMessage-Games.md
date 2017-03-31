@@ -8,7 +8,7 @@ First declare this bool in `MessagesViewController.h` as in the following exampl
 }
 ```
 
-Now go to `MessagesViewController.m` script and initialize the SDK.
+Now open the `MessagesViewController.m` script and initialize the SDK.
 
 ```objective-c
 - (void)viewDidLoad {
