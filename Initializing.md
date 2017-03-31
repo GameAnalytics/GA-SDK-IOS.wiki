@@ -50,4 +50,4 @@ Below is common example of the code placed in the **AppDelegate** class.
 It is important at this stage that you make sure the initialisation is done correctly. You can verify this by looking after logs tagged with GameAnalytics that confirm events are being sent. Read more about printing info and verbose logs [here](https://github.com/GameAnalytics/GA-SDK-IOS/wiki/Debugging).
 
   
-[**NEXT &nbsp;→**](About-Events)
+[**NEXT &nbsp;→**](iMessage-Games)

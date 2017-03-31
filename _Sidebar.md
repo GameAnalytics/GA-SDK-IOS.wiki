@@ -9,7 +9,8 @@ INITIALIZE SDK
 ----------------------------------
 - [Using the SDK](Using-the-SDK)  
 - [Configuration](Configuration)  
-- [Initializing](Initializing)  
+- [Initializing](Initializing)
+- [iMessage Games](iMessage-Games)  
 
 ADDING EVENTS
 ----------------------------------
