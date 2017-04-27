@@ -20,7 +20,7 @@ Field            | Type    | Description | Example
 :---------------- | :------- | :------------- | :-----------
 customDimension  | string  | One of the available dimension values set in the [configuration phase](Configuration). Will persist cross session. Set to nil to reset. | ninja
 
-To reset a custom dimensions during a session simply set the dimension name to `nil`. For instance, to reset the custom dimension 01 the following call needs to be written:
+To reset a custom dimension during a session simply set the dimension name to `nil`. For instance, to reset the custom dimension 01 the following call needs to be written:
 
 ```
 [GameAnalytics setCustomDimension01:nil];
