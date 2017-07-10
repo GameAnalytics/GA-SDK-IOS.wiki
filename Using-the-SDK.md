@@ -10,7 +10,7 @@ The **configuration** and **initialization** steps should be called inside the c
 Once step 1 & 2 is done you can add events at different parts of the game code where some relevant action is happening.
 
 
-Remember to import the GameAnalytics.h file whenever you need to call the SDK.
+Remember to import the GameAnalytics.h file whenever you need to call the SDK (not needed in Swift after bridging header has been set).
 ``` objective-c
  #import "GameAnalytics.h"
 ```
