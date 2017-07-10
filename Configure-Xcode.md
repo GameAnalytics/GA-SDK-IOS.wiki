@@ -17,7 +17,7 @@ Create a header file called **GameAnalytics-Bridging-Header.h** and add this lin
 #import "GameAnalytics.h"
 ```
 
-In the **Build Settings** for the Xcode Swift project locate the section called "**Swift Compiler - code generation**" and the field "**Objective-C Bridging Header**". Add a link to the **GameAnalytics-Bridging-Header.h** file. It should now work in Swift throughout the project.
+In the **Build Settings** for the Xcode Swift project locate the section called "**Swift Compiler - General**" and the field "**Objective-C Bridging Header**". Add a link to the **GameAnalytics-Bridging-Header.h** file. It should now work in Swift throughout the project.
 
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/native_ios/swift_bridging.png)
 
