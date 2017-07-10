@@ -1,8 +1,11 @@
 Call this method to initialize using the **game key** and **game secret** for your game. 
 
 ``` objective-c
-// Initialize
+// Initialize (Objective-C)
 [GameAnalytics initializeWithGameKey:@"[game key]" gameSecret:@"[secret key]"];
+
+// Initialize (Swift)
+GameAnalytics.initializeWithGameKey("[game key]", "[secret key]");
 ``` 
 
 >:bulb:  
@@ -17,6 +20,7 @@ Once initialize is called it will **start the first session** and automatically 
 ## Example
 Below is common example of the code placed in the **AppDelegate** class.
 
+**Objective-C:**
 ``` objective-c  
  #import "GameAnalytics.h"
 
@@ -42,6 +46,35 @@ Below is common example of the code placed in the **AppDelegate** class.
 
     // Initialize
     [GameAnalytics initializeWithGameKey:@"[game key]" gameSecret:@"[secret key]"];
+    
+    return YES;
+}
+```
+
+**Swift:**
+``` swift  
+func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplicationLaunchOptionsKey: Any]?) -> Bool {
+
+    // ... other code from your project ...
+
+    // Enable implementation log (disable in production)
+    GameAnalytics.setEnabledInfoLog(true);
+    GameAnalytics.setEnabledVerboseLog(true);
+
+    // Set build version
+    GameAnalytics.configureBuild("0.1.0");
+
+    // Set available virtual currencies and item types
+    GameAnalytics.configureAvailableResourceCurrencies(["gems", "gold"]);
+    GameAnalytics.configureAvailableResourceItemTypes(["boost", "lives"]);
+
+    // Set available custom dimensions
+    GameAnalytics.configureAvailableCustomDimensions01(["ninja", "samurai"]);
+    GameAnalytics.configureAvailableCustomDimensions02(["whale", "dolphin"]);
+    GameAnalytics.configureAvailableCustomDimensions03(["horde", "alliance"]);
+
+    // Initialize
+    GameAnalytics.initializeWithGameKey(withGameKey:"[game key]", gameSecret:"[secret key]");
     
     return YES;
 }
