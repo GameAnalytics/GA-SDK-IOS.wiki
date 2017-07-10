@@ -5,17 +5,29 @@ When the player then finishes the attempt a **fail** or **complete** event shoul
 
 Add a progression **start** event.
 ``` objective-c
+ // Objective-C
  [GameAnalytics addProgressionEventWithProgressionStatus:GAProgressionStatusStart progression01:@"world01" progression02:@"stage01" progression03:@"level01"];
+
+ // Swift
+ GameAnalytics.addProgressionEvent(with: GAProgressionStatusStart progression01:"world01" progression02:"stage01" progression03:"level01")
 ```
 
 Add a progression **start** event using only Progression1.
 ``` objective-c
+ // Objective-C
  [GameAnalytics addProgressionEventWithProgressionStatus:GAProgressionStatusStart progression01:@"world01" progression02:nil progression03:nil];
+
+ // Swift
+ GameAnalytics.addProgressionEvent(with: GAProgressionStatusStart progression01:"world01" progression02:nil progression03:nil)
 ```
 
 Add a progression **complete** event with or without score.  
 ``` objective-c
+ // Objective-C
  [GameAnalytics addProgressionEventWithProgressionStatus:GAProgressionStatusComplete progression01:@"world01" progression02:@"stage01" progression03:@"level01" score:15000];
+
+ // Swift
+ GameAnalytics.addProgressionEvent(with: GAProgressionStatusComplete progression01:"world01" progression02:"stage01" progression03:"level01" score:15000)
 ```
 
 It is not required to use all 3 if your game does not have them. 
