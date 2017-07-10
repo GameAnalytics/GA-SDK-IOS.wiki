@@ -8,12 +8,21 @@ The queue will execute each task sequentially. If the SDK add several tasks to t
 Consider this example with 3 calls.
 
 ``` objective-c
+// Objective-C
 // Configure build version
 [GameAnalytics configureBuild:@"alpha 0.1.0"];
 // Initialize
 [GameAnalytics initializeWithGameKey:@"12341234123412341234123412341234" gameSecret:@"1234123412341234123412341234123412341234"];
 // Add Design event
 [GameAnalytics addDesignEventWithEventId:@"Some:Event"];
+
+// Swift
+// Configure build version
+GameAnalytics.configureBuild("alpha 0.1.0");
+// Initialize
+GameAnalytics.initialize(withGameKey: "12341234123412341234123412341234" gameSecret:@"1234123412341234123412341234123412341234")
+// Add Design event
+GameAnalytics.addDesignEvent(withEventId: "Some:Event")
 ``` 
 
 The configureBuild is required to be called **before initialize** is completely finished. The design event call is required **after initialize** is finished. The queuing will make sure that each task is completely finished before proceeding to the next one.
