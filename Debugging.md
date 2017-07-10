@@ -33,7 +33,7 @@ Enable verbose log when troubleshooting events.
  [GameAnalytics setEnabledVerboseLog:YES];
 
  // Swift
- GameAnalytics.setEnabledVerboseLog:YES(true)
+ GameAnalytics.setEnabledVerboseLog(true)
 ```
 
 This can result in a lot of text. When troubleshooting/debugging events it is therefore recommended to enable/disable when performing the action that need inspection.
@@ -50,11 +50,11 @@ Troubleshooting example.
 
  // Swift
  // enable verbose log
- GameAnalytics.setEnabledVerboseLog:YES(true)
+ GameAnalytics.setEnabledVerboseLog(true)
  // add event you need to troubleshoot / inspect
  GameAnalytics.addDesignEvent(withEventId: "Some:Event" value:100)
  // disable verbose log 
- GameAnalytics.setEnabledVerboseLog:YES(false)
+ GameAnalytics.setEnabledVerboseLog(false)
 ```
 
   
