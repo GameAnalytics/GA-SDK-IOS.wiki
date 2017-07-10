@@ -1,5 +1,6 @@
-You can adapt the SDK to track iMessage extension apps. Due to the nature of extension apps the initializing phase needs to be nested under an initialize check in the `viewDidLoad` method in the `MessagesViewController.m` script.
+You can adapt the SDK to track iMessage extension apps. Due to the nature of extension apps the initializing phase needs to be nested under an initialize check in the `viewDidLoad` method in the `MessagesViewController.m`  (or `MessagesViewController.swift` for Swift) script.
 
+####Objective-C
 First declare this bool in `MessagesViewController.h` as in the following example:
 
 ```objective-c
@@ -23,6 +24,19 @@ Now open the `MessagesViewController.m` script and initialize the SDK.
 ```
 
 Remember to import the `GameAnalytics.h` header.
+
+####Swift
+```objective-c
+- (void)viewDidLoad {
+    [super viewDidLoad];
+    if(!GA_started){
+        // Do any additional GameAnalytics setup here (custom dimensions, enable/disable logging etc).
+        //..
+        [GameAnalytics initializeWithGameKey:@"[game key]" gameSecret:@"[secret key]"];
+    }
+    GA_started = YES;
+}
+```
 
 > :bulb:  
 > The SDK tracks the activity within your extension; if your extension contains multiple games then we suggest to track the custom activity of each game using [design events](Design).
