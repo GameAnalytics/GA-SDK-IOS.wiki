@@ -5,7 +5,7 @@ Call this method to initialize using the **game key** and **game secret** for yo
 [GameAnalytics initializeWithGameKey:@"[game key]" gameSecret:@"[secret key]"];
 
 // Initialize (Swift)
-GameAnalytics.initializeWithGameKey("[game key]", "[secret key]");
+GameAnalytics.initialize(withGameKey: "[game key]", gameSecret: "[secret key]");
 ``` 
 
 >:bulb:  
@@ -74,7 +74,7 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
     GameAnalytics.configureAvailableCustomDimensions03(["horde", "alliance"]);
 
     // Initialize
-    GameAnalytics.initializeWithGameKey(withGameKey:"[game key]", gameSecret:"[secret key]");
+    GameAnalytics.initialize(withGameKey:"[game key]", gameSecret:"[secret key]");
     
     return YES;
 }
