@@ -10,7 +10,11 @@ Short messages will be output when enabled explaining when some action is being 
 
 Enable info log when implementing the SDK - remember to **turn it off** in production!
 ``` objective-c
+ // Objective-C
  [GameAnalytics setEnabledInfoLog:YES];
+
+ // Swift
+ GameAnalytics.setEnabledInfoLog(true)
 ```
 
 ``` ShellSession
@@ -25,13 +29,18 @@ Console output when each event is added (all fields) in JSON string format. This
 
 Enable verbose log when troubleshooting events.
 ``` objective-c
+ // Objective-C
  [GameAnalytics setEnabledVerboseLog:YES];
+
+ // Swift
+ GameAnalytics.setEnabledVerboseLog:YES(true)
 ```
 
 This can result in a lot of text. When troubleshooting/debugging events it is therefore recommended to enable/disable when performing the action that need inspection.
 
 Troubleshooting example.
 ``` objective-c
+ // Objective-C
  // enable verbose log
  [GameAnalytics setEnabledVerboseLog:YES];
  // add event you need to troubleshoot / inspect
@@ -39,6 +48,13 @@ Troubleshooting example.
  // disable verbose log 
  [GameAnalytics setEnabledVerboseLog:NO];
 
+ // Swift
+ // enable verbose log
+ GameAnalytics.setEnabledVerboseLog:YES(true)
+ // add event you need to troubleshoot / inspect
+ GameAnalytics.addDesignEvent(withEventId: "Some:Event" value:100)
+ // disable verbose log 
+ GameAnalytics.setEnabledVerboseLog:YES(false)
 ```
 
   
