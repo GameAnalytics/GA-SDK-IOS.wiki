@@ -38,7 +38,7 @@ override func viewDidLoad() {
     if(!GA_started){
         // Do any additional GameAnalytics setup here (custom dimensions, enable/disable logging etc).
         //..
-        GameAnalytics.initialize(withGameKey:"[game key]", gameSecret:@"[secret key]");
+        GameAnalytics.initialize(withGameKey:"[game key]", gameSecret:"[secret key]");
     }
     GA_started = true;
 }
