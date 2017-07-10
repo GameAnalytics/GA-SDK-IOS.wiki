@@ -6,12 +6,20 @@ Every game is special. Therefore some needed events might not be covered by our 
  
 To add a design event call the following method.
 ``` objective-c
+ // Objective-C
  [GameAnalytics addDesignEventWithEventId:@"Kill:Sword:Robot"];
+
+ // Swift
+ GameAnalytics.addDesignEvent(withEventId: "Kill:Sword:Robot")
 ```
 
 It is also possible to add a float value to the event.
 ``` objective-c
+ // Objective-C
  [GameAnalytics addDesignEventWithEventId:@"BossFights:FireLord:KillTimeUsed" value:@234];
+
+ // Swift
+ GameAnalytics.addDesignEvent(withEventId: "BossFights:FireLord:KillTimeUsed" value:234)
 ```
 
  
