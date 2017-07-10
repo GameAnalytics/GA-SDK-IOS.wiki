@@ -10,8 +10,11 @@ The **configuration phase** happens **before initialization** is called. The ava
 
 Build is used to specify the current version of your game. Specify it using a string. Recommended to use a 3 digit version like [major].[minor].[patch] 
 ``` objective-c
- // Set build version
+ // Set build version (Objective-C)
  [GameAnalytics configureBuild:@"alpha 0.1.0"];
+
+// Set build version (Swift)
+GameAnalytics.configureBuild("alpha 0.1.0");
 ```
 
 
@@ -23,8 +26,11 @@ The SDK will automatically generate a user id and this is perfectly fine for alm
 Note that if you introduce this into a game that is already deployed (using the automatic id) it will start counting existing users as **new users** and your metrics will be affected. Use this from the start of the app lifetime. 
 
 ``` objective-c
- // Set custom user id
+ // Set custom user id (Objective-C)
  [GameAnalytics configureUserId:@"user1234567879"];
+
+ // Set custom user id (Swift)
+ GameAnalytics.configureUserId("user1234567879");
 ```
 
 **Specifying allowed values**
@@ -37,6 +43,7 @@ For certain types it is required to define a whitelist containing possible uniqu
 
 
 ``` objective-c
+ // Objective-C
  [GameAnalytics configureAvailableResourceCurrencies:@[@"gems", @"gold"]];
  [GameAnalytics configureAvailableResourceItemTypes:@[@"boost", @"lives"]];
 
@@ -44,6 +51,15 @@ For certain types it is required to define a whitelist containing possible uniqu
  [GameAnalytics configureAvailableCustomDimensions01:@[@"ninja", @"samurai"]];
  [GameAnalytics configureAvailableCustomDimensions02:@[@"whale", @"dolphin"]];
  [GameAnalytics configureAvailableCustomDimensions03:@[@"horde", @"alliance"]];
+
+ // Swift
+ GameAnalytics.configureAvailableResourceCurrencies(["gems", "gold"]);
+ GameAnalytics.configureAvailableResourceItemTypes(["boost", "lives"]);
+
+ // Set available custom dimensions
+ GameAnalytics.configureAvailableCustomDimensions01(["ninja", "samurai"]);
+ GameAnalytics.configureAvailableCustomDimensions02(["whale", "dolphin"]);
+ GameAnalytics.configureAvailableCustomDimensions03(["horde", "alliance"]);
 ```
 
 
@@ -55,8 +71,11 @@ For certain types it is required to define a whitelist containing possible uniqu
 
 If you use an engine framework (like [Cocos2d](http://cocos2d.org/)) then it is possible to specify this here.
 ``` objective-c
- // Set engine version
+ // Set engine version (Objective-C)
  [GameAnalytics configureEngineVersion:@"cocos2d 2.2.6"];
+
+ // Set engine version (Swift)
+ GameAnalytics.configureEngineVersion("cocos2d 2.2.6");
 ```
 -->
   
