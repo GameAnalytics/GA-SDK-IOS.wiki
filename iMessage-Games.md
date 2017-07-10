@@ -1,6 +1,6 @@
 You can adapt the SDK to track iMessage extension apps. Due to the nature of extension apps the initializing phase needs to be nested under an initialize check in the `viewDidLoad` method in the `MessagesViewController.m`  (or `MessagesViewController.swift` for Swift) script.
 
-####Objective-C
+#### Objective-C
 First declare this bool in `MessagesViewController.h` as in the following example:
 
 ```objective-c
@@ -25,7 +25,7 @@ Now open the `MessagesViewController.m` script and initialize the SDK.
 
 Remember to import the `GameAnalytics.h` header.
 
-####Swift
+#### Swift
 ```objective-c
 - (void)viewDidLoad {
     [super viewDidLoad];
