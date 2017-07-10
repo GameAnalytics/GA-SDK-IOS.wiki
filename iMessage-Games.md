@@ -26,15 +26,24 @@ Now open the `MessagesViewController.m` script and initialize the SDK.
 Remember to import the `GameAnalytics.h` header.
 
 #### Swift
-```objective-c
-- (void)viewDidLoad {
-    [super viewDidLoad];
+```swift
+class MessagesViewController: MSMessagesAppViewController {
+
+// other part of class
+
+var GA_started:Bool = false
+
+override func viewDidLoad() {
+    super.viewDidLoad()
     if(!GA_started){
         // Do any additional GameAnalytics setup here (custom dimensions, enable/disable logging etc).
         //..
-        [GameAnalytics initializeWithGameKey:@"[game key]" gameSecret:@"[secret key]"];
+        GameAnalytics.initialize(withGameKey:"[game key]", gameSecret:@"[secret key]");
     }
-    GA_started = YES;
+    GA_started = true;
+}
+
+// rest of class
 }
 ```
 
