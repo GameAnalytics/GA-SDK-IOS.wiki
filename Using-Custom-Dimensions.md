@@ -11,9 +11,15 @@ During the game it is possible to set the **active** value for each custom dimen
 
 Setting each custom dimension.
 ``` objective-s
+ // Objective-C
  [GameAnalytics setCustomDimension01:@"ninja"];
  [GameAnalytics setCustomDimension02:@"dolphin"];
  [GameAnalytics setCustomDimension03:@"horde"];
+
+ // Swift
+ GameAnalytics.setCustomDimension01("ninja")
+ GameAnalytics.setCustomDimension02("dolphin")
+ GameAnalytics.setCustomDimension03("horde")
 ```
 
 Field            | Type    | Description | Example
@@ -23,7 +29,11 @@ customDimension  | string  | One of the available dimension values set in the [c
 To reset a custom dimension during a session simply set the dimension name to `nil`. For instance, to reset the custom dimension 01 the following call needs to be written:
 
 ```
+// Objective-C
 [GameAnalytics setCustomDimension01:nil];
+
+// Swift
+GameAnalytics.setCustomDimension01(nil)
 ```
 
  
