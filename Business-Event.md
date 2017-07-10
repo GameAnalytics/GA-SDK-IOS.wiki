@@ -17,7 +17,11 @@ Business event with receipt
 -------------------------
 When an in-app purchase is completed call the following method.
 ``` objective-c
+ // Objective-C
  [GameAnalytics addBusinessEventWithCurrency:@"USD" amount:999 itemType:@"Weapon" itemId:@"SwordOfFire" cartType:@"Menu" receipt:**receipt string**];
+
+ // Swift
+ GameAnalytics.addBusinessEvent(withCurrency: "USD" amount:999 itemType:"Weapon" itemId:"SwordOfFire" cartType:"Menu" receipt:**receipt string**)
 ```
 
 
@@ -37,15 +41,30 @@ If the receipt is **nil** (or is an invalid receipt) then the GA servers will re
 
 In iOS objective-c you can get the receipt string like this (iOS7+).
 ```objective-c
+ // Objective-C
  NSURL *receiptUrl = [[NSBundle mainBundle] appStoreReceiptURL];
  if (![[NSFileManager defaultManager] fileExistsAtPath:[receiptUrl path]]) {
      NSData *receiptData = [NSData dataWithContentsOfURL:receiptUrl];
      NSString *receipt = [receiptData base64EncodedStringWithOptions:0];
  }
+
+ // Swift
+ let receiptUrl = Bundle.main.appStoreReceiptURL?.path;
+ if (!FileManager.default.fileExists(atPath: receiptUrl!)) {
+     var receiptData:Data?
+     do{
+         receiptData = try Data.init(contentsOf: Bundle.main.appStoreReceiptURL!)
+     }
+     catch{
+         print("ERROR: " + error.localizedDescription)
+     }
+     let receipt = receiptData?.base64EncodedString(options: Data.Base64EncodingOptions.init(rawValue: 0))
+ }
 ```
 
 For iOS6 you need the transaction object to get the receipt.
 ```objective-c
+    // Objective-C
     NSData *receiptData = [transaction transactionReceipt];
     NSString *receipt = [receiptData base64Encoding];
 ```  
@@ -59,7 +78,11 @@ Using an alternative method it is possible to let the SDK **retrieve the receipt
 > Using this method on **iOS6.x** devices will cause the business event to be ignored. When supporting iOS6 you should retrieve and specify receipt manually.
 
 ``` objective-c
+ // Objective-C
  [GameAnalytics addBusinessEventWithCurrency:@"USD" amount:999 itemType:@"Weapon" itemId:@"SwordOfFire" cartType:@"Menu" autoFetchReceipt: YES];
+
+ // Swift
+ GameAnalytics.addBusinessEvent(withCurrency: "USD" amount:999 itemType:"Weapon" itemId:"SwordOfFire" cartType:"Menu" autoFetchReceipt: true)
 ```  
 
 
@@ -75,12 +98,19 @@ In Objective-C you implement IAP using the [SKProduct](https://developer.apple.c
 The code below demonstrates how to get price (cents) and currency from an SKProduct object called **skProduct**.
 
 ``` objective-c
+    // Objective-C
     // price in cents + local currency
     NSNumberFormatter *numberFormatter = [[NSNumberFormatter alloc] init];
     [numberFormatter setLocale:skProduct.priceLocale];
     NSString *currency = [numberFormatter currencyCode];
     NSInteger priceInCents = [[skProduct.price decimalNumberByMultiplyingBy:[NSDecimalNumber decimalNumberWithString:@"100"]] intValue];
 
+    // Swift
+    // price in cents + local currency
+    let numberFormatter = NumberFormatter.init()
+    numberFormatter.locale = skProduct?.priceLocale
+    let currency = numberFormatter.currencyCode
+    let priceInCents = skProduct?.price.multiplying(by: 100)
 ```
 
 
