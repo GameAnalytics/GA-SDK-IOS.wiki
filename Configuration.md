@@ -13,8 +13,8 @@ Build is used to specify the current version of your game. Specify it using a st
  // Set build version (Objective-C)
  [GameAnalytics configureBuild:@"alpha 0.1.0"];
 
-// Set build version (Swift)
-GameAnalytics.configureBuild("alpha 0.1.0");
+ // Set build version (Swift)
+ GameAnalytics.configureBuild("alpha 0.1.0")
 ```
 
 
@@ -30,7 +30,7 @@ Note that if you introduce this into a game that is already deployed (using the 
  [GameAnalytics configureUserId:@"user1234567879"];
 
  // Set custom user id (Swift)
- GameAnalytics.configureUserId("user1234567879");
+ GameAnalytics.configureUserId("user1234567879")
 ```
 
 **Specifying allowed values**
@@ -53,13 +53,13 @@ For certain types it is required to define a whitelist containing possible uniqu
  [GameAnalytics configureAvailableCustomDimensions03:@[@"horde", @"alliance"]];
 
  // Swift
- GameAnalytics.configureAvailableResourceCurrencies(["gems", "gold"]);
- GameAnalytics.configureAvailableResourceItemTypes(["boost", "lives"]);
+ GameAnalytics.configureAvailableResourceCurrencies(["gems", "gold"])
+ GameAnalytics.configureAvailableResourceItemTypes(["boost", "lives"])
 
  // Set available custom dimensions
- GameAnalytics.configureAvailableCustomDimensions01(["ninja", "samurai"]);
- GameAnalytics.configureAvailableCustomDimensions02(["whale", "dolphin"]);
- GameAnalytics.configureAvailableCustomDimensions03(["horde", "alliance"]);
+ GameAnalytics.configureAvailableCustomDimensions01(["ninja", "samurai"])
+ GameAnalytics.configureAvailableCustomDimensions02(["whale", "dolphin"])
+ GameAnalytics.configureAvailableCustomDimensions03(["horde", "alliance"])
 ```
 
 
@@ -75,7 +75,7 @@ If you use an engine framework (like [Cocos2d](http://cocos2d.org/)) then it is 
  [GameAnalytics configureEngineVersion:@"cocos2d 2.2.6"];
 
  // Set engine version (Swift)
- GameAnalytics.configureEngineVersion("cocos2d 2.2.6");
+ GameAnalytics.configureEngineVersion("cocos2d 2.2.6")
 ```
 -->
   
