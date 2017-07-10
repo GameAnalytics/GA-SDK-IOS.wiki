@@ -19,7 +19,11 @@ A session will end once the game is **going to background**.
 You can enable/disable **manual session handling** if you wish to control when sessions end/start.  
 
 ``` obj-c 
+// Objective-C
 [GameAnalytics setEnabledManualSessionHandling:YES];
+
+// Swift
+GameAnalytics.setEnabledManualSessionHandling(true)
 ```
 
 You will then need to call **endSession** and **startSession** at the appropriate times.  
@@ -31,7 +35,11 @@ You will then need to call **endSession** and **startSession** at the appropriat
 ### endSession()  
 
 ``` obj-c 
+// Objective-C
 [GameAnalytics endSession];
+
+// Swift
+GameAnalytics.endSession()
 ```
 
 This will end a session if:
@@ -43,7 +51,11 @@ This will end a session if:
 ### startSession()  
 
 ``` obj-c 
+// Objective-C
 [GameAnalytics startSession];
+
+// Swift
+GameAnalytics.startSession()
 ```
 
 This will start a new session if:
