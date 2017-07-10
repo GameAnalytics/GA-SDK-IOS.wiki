@@ -4,7 +4,11 @@ Used to track custom error events in the game. You can group the events by sever
 
 To add a custom error event call the following function:
 ``` objective-c
+ // Objective-C
  [GameAnalytics addErrorEventWithSeverity:GAErrorSeverityDebug message:@"Something went bad in some of the smelly code!"];
+
+ // Swift
+ GameAnalytics.addErrorEvent(with: GAErrorSeverityDebug message:"Something went bad in some of the smelly code!")
 ```
  
 
