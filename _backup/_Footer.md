@@ -1,1 +1,0 @@
-[Home](Home) • [Support](http://support.gameanalytics.com/) • [www.gameanalytics.com](http://www.gameanalytics.com) 
